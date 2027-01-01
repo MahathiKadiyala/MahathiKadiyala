@@ -1,0 +1,32 @@
+name: Refresh public profile statistics
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-statistics
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and validate public cards
+        run: python3 .github/refresh.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save changed statistics only
+        run: |
+          git add -- assets/github-stats.svg assets/github-languages.svg assets/github-contributions.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public profile statistics"
+          git push origin HEAD:main

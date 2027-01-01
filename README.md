@@ -6,15 +6,6 @@ I am a passionate learner with strong problem-solving skills and proficiency in 
 
 I’m actively seeking entry-level opportunities in software engineering and AI/ML.
 
-## Featured projects
-
-<p align="center">
-<a href="https://github.com/MahathiKadiyala/NiyamNetra"><img src="assets/NiyamNetra.png" width="49%" alt="NiyamNetra Flags packaging labels that violate legal requirements. Computer vision"></a>
-<a href="https://github.com/MahathiKadiyala/Work_Mithra"><img src="assets/Work_Mithra.png" width="49%" alt="WorkMithra Lets people hire local workers in their own language. Voice AI"></a>
-<a href="https://github.com/MahathiKadiyala/AI-Road-Vehicle-Safety-System"><img src="assets/AI-Road-Vehicle-Safety-System.png" width="49%" alt="AI Road &amp; Vehicle Safety System Identifies road hazards and assesses vehicle safety. Machine learning"></a>
-<a href="https://github.com/MahathiKadiyala/CollabSpace"><img src="assets/CollabSpace.png" width="49%" alt="CollabSpace Keeps student teams’ tasks, files and decisions together. Full stack"></a>
-</p>
-
 ## Technical skills
 
 <img src="assets/skills-programming.png" width="100%" alt="Programming languages C C++ Python">
@@ -25,6 +16,15 @@ I’m actively seeking entry-level opportunities in software engineering and AI/
 <img src="assets/skills-deep.png" width="100%" alt="Deep learning CNNs RNNs LSTMs Transfer Learning YOLO TensorFlow PyTorch">
 <img src="assets/skills-developer.png" width="100%" alt="Developer tools Git GitHub VS Code Google Colab">
 
+## Featured projects
+
+<p align="center">
+<a href="https://github.com/MahathiKadiyala/NiyamNetra"><img src="assets/NiyamNetra.png" width="49%" alt="NiyamNetra Flags packaging labels that violate legal requirements."></a>
+<a href="https://github.com/MahathiKadiyala/Work_Mithra"><img src="assets/Work_Mithra.png" width="49%" alt="WorkMithra Lets people hire local workers in their own language."></a>
+<a href="https://github.com/MahathiKadiyala/AI-Road-Vehicle-Safety-System"><img src="assets/AI-Road-Vehicle-Safety-System.png" width="49%" alt="AI Road &amp; Vehicle Safety System Identifies road hazards and assesses vehicle safety."></a>
+<a href="https://github.com/MahathiKadiyala/CollabSpace"><img src="assets/CollabSpace.png" width="49%" alt="CollabSpace Keeps student teams’ tasks, files and decisions together."></a>
+</p>
+
 ## Achievements
 
 - **Top 8** — Hack with Aditya 2026 · WorkMithra
@@ -34,9 +34,10 @@ I’m actively seeking entry-level opportunities in software engineering and AI/
 ## GitHub statistics
 
 <div align="center">
-  <img src="./assets/github-stats.svg" alt="Mahathi's GitHub statistics" width="49%" />
-  <img src="./assets/github-languages.svg" alt="Top languages by repository" width="49%" />
-  <img src="./assets/github-contributions.svg" alt="Weekly GitHub contributions over the past year" width="99%" />
+  <img src="./assets/github-stats.svg" alt="Mahathi's GitHub statistics" width="39%" />
+  <img src="./assets/github-languages.svg" alt="Top languages by repository" width="39%" />
+  <br>
+  <img src="./assets/github-contributions.svg" alt="Weekly GitHub contributions over the past year" width="79%" />
 </div>
 
 ## Coding profiles

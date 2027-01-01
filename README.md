@@ -62,8 +62,8 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MahathiKadiyala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahathiKadiyala&layout=compact&theme=tokyonight&hide_border=true&hide=C%2B%2B" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MahathiKadiyala&theme=tokyonight" alt="Mahathi’s GitHub statistics" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MahathiKadiyala&theme=tokyonight&exclude=C%2B%2B" alt="Top languages by repository" height="165" />
 </div>
 
 ## 💻 Coding Profiles
